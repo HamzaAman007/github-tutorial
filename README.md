@@ -5,7 +5,7 @@ This is a tutorial on how to setup a github! Wohooooooo!
 # My First Project 🎉
 
 Hi everyone! 👋  
-This is my first project for using DataQuest.
+This is my first project for using Dataquest.
 
 ## 🧠 What I Learned
 - How to upload a Jupyter notebook to GitHub  
